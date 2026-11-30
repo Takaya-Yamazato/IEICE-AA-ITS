@@ -38,16 +38,17 @@ IEICE Taipei Section
 ---
 
 ## Program
+[The detailed program is shown here!](https://www.ieice.org/cs/aa-its/program/program20261203-en.html)
 
 ## Day 1: December 3 (Thursday) — Academic Session & Keynotes
 
 * **13:00 - 13:30** Reception
 * **13:30 - 13:50** Opening Remarks
-* **13:50** Invited Lectures (3 presentations)
-* **14:50** Break
-* **15:00** Invited Lectures (3 presentations)
-* **16:00** Break
-* **16:20** Panel Discussion
+* **14:00** Invited Lectures (3 presentations)
+* **15:00** Break
+* **15:10** Invited Lectures (3 presentations)
+* **16:10** Break
+* **16:30** Panel Discussion
 * **17:20** Closing Remarks
 * **17:30** Corporate Exhibition & Poster Session
 * **18:30** Adjourn
