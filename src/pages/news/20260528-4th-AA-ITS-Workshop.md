@@ -10,7 +10,7 @@ tags:
 - 4th Workshop on In-vehicle ICT and AD/ADAS-ITS Infrastructure for Regional ICT Platforms (4th AA-ITS Workshop)
 - 4th AA-ITS Workshop
 ---
-[2026.11.30 update]
+[2026.12.01 update]
 
 ### [Go to English page](/news/20260528-4th-AA-ITS-Taiwan-Workshop/)
 
@@ -25,8 +25,8 @@ tags:
 後援：ITS Japan  
 テクニカルスポンサー：Technical sponsor by IEICE Taipei Section
 ## 【日時】 2026年12月3日～4日 (updated)
-## 【会場】 [財団法人資訊工業策進会（III）building](https://www.iii.org.tw/en)
-### （台湾台北市民生東路4段133号14階）
+## 【会場】 [財団法人資訊工業策進会（III）building 14階「創新廳」](https://www.iii.org.tw/en)
+### （台北市松山區民生東路四段133號）
 ## 【参加費】
 30,000 JPY（会員），40,000 JPY（非会員），10,000 JPY（学生），5,000 JPY（オンライン参加）   
 ※オンライン参加について，現地視察，企業展示，デモなどのオンライン配信は致しません．研究会の一部のみの配信となりますこと，ご了承ください．
