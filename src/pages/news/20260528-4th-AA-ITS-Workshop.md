@@ -76,7 +76,7 @@ tags:
 ![Henry Meng](./img/20261203/meng.jpg)
 
 * **Henry Meng** (Chief Research and Development Officer, Institute for Information Industry, Taiwan)
-* **Title:** Smart Pole Empowering Two-Wheeler Safety: AI Roadside Perception and Real-Time Risk Warning
+* **Title:** AI-Powered Next-Gen Connected Mobility: From Smart Pole Roadside Perception to Two-Wheeler Safety
 * **Abstract:** This presentation explores innovative applications of smart poles to enhance the safety of two-wheeler riders and vulnerable road users. It introduces how the Institute for Information Industry (III) leverages smart sensing and Vehicle-to-Everything (V2X) technologies to integrate roadside environmental perception, traffic risk detection, and real-time information delivery. These capabilities help drivers identify blind spots and potential collision risks earlier, improving safety alerts at intersections. By integrating intelligent roadside infrastructure with cooperative vehicle-infrastructure systems, the approach extends the perception capabilities of conventional in-vehicle systems and provides enhanced safety protection for motorcyclists, cyclists, and pedestrians, demonstrating the potential of Taiwan’s intelligent transportation technologies to improve road safety.
 
 
