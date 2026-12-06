@@ -18,7 +18,7 @@ tags:
 # 4th AA-ITS Taiwan Workshop
 * Organized by:    
 -Special Technical Committee on In-vehicle ICT and AD/ADAS-ITS Infrastructure for Regional ICT Platforms (AA-ITS), IEICE   
--Institute for Information Industry (III)   
+-[Institute for Information Industry (III)](https://www.iii.org.tw/en)   
 
 * Co-organized by:    
 Technical Committee on Intelligent Transport Systems (ITS), IEICE
@@ -29,10 +29,10 @@ IEICE Taipei Section
 
 ## **Dates:** December 3 – 4, 2026 (Updated from May)
 ## **Venue:** [III Building, 14th Floor, No. 133, Section 4, Minsheng East Road, Taipei City, Taiwan](https://www.iii.org.tw/en)   
-会場：資訊工業策進會（III）14階「創新廳」   
+会場：[資訊工業策進會（III）](https://www.iii.org.tw/en) 14階「創新廳」   
 住所：台北市松山區民生東路四段133號
 
-## **Registration Fee:
+## Registration Fee:
 30,000 JPY (IEICE member)，40,000 JPY (non member), 10,000 JPY (student), 5,000 JPY (Online)   
  *Note: Field visits, corporate exhibitions, and demonstrations will not be live-streamed; online access covers selected portions of the workshop only.*
 
