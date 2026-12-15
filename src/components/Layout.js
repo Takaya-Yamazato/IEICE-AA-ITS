@@ -15,7 +15,6 @@ const TemplateWrapper = ({ children }) => {
   return (
     <div>
       {/* <Helmet> */}
-        <html lang="ja" data-theme="light" />
         <title>{title}</title>
         <meta name="description" content={description} />
         <meta name="google-site-verification" content="Viu1tTlB0gYLqQg8uNX83TJJ1Cuh5Zqj-u8AsZyWcZ0" />
