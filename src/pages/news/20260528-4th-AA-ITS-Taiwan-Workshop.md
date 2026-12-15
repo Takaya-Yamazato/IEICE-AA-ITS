@@ -15,28 +15,43 @@ tags:
 ### [Go to Japanese page](/news/20260528-4th-AA-ITS-Workshop/)
 ---
 
-# Overview
+# 4th AA-ITS Taiwan Workshop
+* Organized by:    
+-Special Technical Committee on In-vehicle ICT and AD/ADAS-ITS Infrastructure for Regional ICT Platforms (AA-ITS), IEICE   
+-[Institute for Information Industry (III)](https://www.iii.org.tw/en)   
 
-* **Dates:** December 3 – 4, 2026 (Updated from May)
-* **Venue:** [III Building, 14th Floor, No. 133, Section 4, Minsheng East Road, Taipei City, Taiwan](https://www.iii.org.tw/en)
-* **Registration Fee (Tentative):** 30,000 – 40,000 JPY (Online: 5,000 JPY)
-* *Note: Field visits, corporate exhibitions, and demonstrations will not be live-streamed; online access covers selected portions of the workshop only.*
+* Co-organized by:    
+Technical Committee on Intelligent Transport Systems (ITS), IEICE
+* Supported by:    
+ITS Japan
+* Technical sponsor by:   
+IEICE Taipei Section
+
+## **Dates:** December 3 – 4, 2026 (Updated from May)
+## **Venue:** [III Building, 14th Floor, No. 133, Section 4, Minsheng East Road, Taipei City, Taiwan](https://www.iii.org.tw/en)   
+会場：[資訊工業策進會（III）](https://www.iii.org.tw/en) 14階「創新廳」   
+住所：台北市松山區民生東路四段133號
+
+## Registration Fee:
+30,000 JPY (IEICE member)，40,000 JPY (non member), 10,000 JPY (student), 5,000 JPY (Online)   
+ *Note: Field visits, corporate exhibitions, and demonstrations will not be live-streamed; online access covers selected portions of the workshop only.*
 
 
 
 ---
 
 ## Program
+[The detailed program is shown here!](https://www.ieice.org/cs/aa-its/program/program20261203-en.html)
 
 ## Day 1: December 3 (Thursday) — Academic Session & Keynotes
 
 * **13:00 - 13:30** Reception
 * **13:30 - 13:50** Opening Remarks
-* **13:50** Invited Lectures (3 presentations)
-* **14:50** Break
-* **15:00** Invited Lectures (3 presentations)
-* **16:00** Break
-* **16:20** Panel Discussion
+* **14:00** Invited Lectures (3 presentations)
+* **15:00** Break
+* **15:10** Invited Lectures (3 presentations)
+* **16:10** Break
+* **16:30** Panel Discussion
 * **17:20** Closing Remarks
 * **17:30** Corporate Exhibition & Poster Session
 * **18:30** Adjourn
@@ -61,10 +76,18 @@ tags:
 
 ---
 
+![Yoshiharu Doi](./img/20261203/doi.jpg)
+
+* **Yoshiharu Doi** (Leader of ITS Smart Pole Promotion Project, ITS Japan. ITS Promotion Dept., Mobility ITS Platform Planning Div., Toyota Motor Corporation)
+* **Title:** ITS cooperative infrastructure in Japan, led by ITS Japan
+* **Abstract:** Abstract: Since 2020, ITS Japan has been engaged in defining specifications for and promoting the adoption of "smart poles"-infrastructure that can support safe driving and autonomous vehicle operations. In 2025, the organization published "Smart Pole Guidelines 1.0." Momentum toward the deployment of smart poles in Japan is accelerating: they have been identified as a key technology within the 17 strategic areas designated by the Cabinet; the Japan Automobile Manufacturers Association has emphasized the necessity of cooperative ITS infrastructure to achieve the goals of "zero traffic fatalities" and "freedom of mobility"; and the promotion of ITS has been incorporated into the Third Plan for the Promotion of Bicycle Use. My presentation will provide an overview of these developments.
+
+---
+
 ![Henry Meng](./img/20261203/meng.jpg)
 
 * **Henry Meng** (Chief Research and Development Officer, Institute for Information Industry, Taiwan)
-* **Title:** Smart Pole Empowering Two-Wheeler Safety: AI Roadside Perception and Real-Time Risk Warning
+* **Title:** AI-Powered Next-Gen Connected Mobility: From Smart Pole Roadside Perception to Two-Wheeler Safety
 * **Abstract:** This presentation explores innovative applications of smart poles to enhance the safety of two-wheeler riders and vulnerable road users. It introduces how the Institute for Information Industry (III) leverages smart sensing and Vehicle-to-Everything (V2X) technologies to integrate roadside environmental perception, traffic risk detection, and real-time information delivery. These capabilities help drivers identify blind spots and potential collision risks earlier, improving safety alerts at intersections. By integrating intelligent roadside infrastructure with cooperative vehicle-infrastructure systems, the approach extends the perception capabilities of conventional in-vehicle systems and provides enhanced safety protection for motorcyclists, cyclists, and pedestrians, demonstrating the potential of Taiwan’s intelligent transportation technologies to improve road safety.
 
 ---
@@ -110,4 +133,4 @@ tags:
 * Final manuscript submission (1 to 6 A4 pages using the [Technical Committee Style Files](https://www.ieice.org/jpn_r/event/kenkyukai/index.html)) is due by Friday, November 27.
 
 ---
-
+![logo](./img/20261203/logo_iii.jpg) 

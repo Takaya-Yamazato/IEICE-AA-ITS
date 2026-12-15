@@ -1,35 +1,46 @@
 ---
 templateKey: blog-post
-title: 4th AA-ITS 台湾ワークショップ（第4回研究会）
+title: 4th AA-ITS ワークショップ（第4回研究会）＠台湾
 date: 2026-12-03T09:00:10.000Z
-description: AA-ITS 台湾ワークショップ（第４回研究会）のプログラムが定まりつつあります．
+description: AA-ITS ワークショップ（第４回研究会）＠台湾のプログラム
 featuredpost: true
 featuredimage: /img/AA-ITS-small.webp
 tags:
-- 車載ICTとAD/ADAS-ITSインフラを核とする地域ICTプラットフォーム 第4回台湾ワークショップの開催案内
+- 車載ICTとAD/ADAS-ITSインフラを核とする地域ICTプラットフォーム 第4回ワークショップ＠台湾の開催案内
 - 4th Workshop on In-vehicle ICT and AD/ADAS-ITS Infrastructure for Regional ICT Platforms (4th AA-ITS Workshop)
 - 4th AA-ITS Workshop
 ---
-[2026.10.20 update]
+[2026.12.01 update]
 
 ### [Go to English page](/news/20260528-4th-AA-ITS-Taiwan-Workshop/)
 
-<h3>(開催日が５月から変更となりました)</h3>
+<h3>(開催日が5月28日-29日から変更となりました)</h3>
 
-# 【日時】 2026年12月3日～4日 (updated)
-# 【会場】 [財団法人資訊工業策進会（III）building](https://www.iii.org.tw/en)
-## （台湾台北市民生東路4段133号14階）
-# 【参加費（予定）】30,000 ～ 40,000 JPY（オンライン参加 5,000 JPY）
-　※オンライン参加について，現地視察，企業展示，デモなどのオンライン配信は致しません．研究会の一部のみの配信となりますこと，ご了承ください．
-# 【プログラム（予定）】
-## 1日目（12月3日（木））
+# 4th AA-ITS ワークショップ（第4回研究会）＠台湾
+主催：   
+- 電子情報通信学会 車載ICTとAD/ADAS-ITS インフラを核とする地域ICTプラットフォームに関する特別研究専門委員会 (IEICE AA-ITS研究会）  
+- Institute for Information Industry (III)   
+
+併催：電子情報通信学会 高度交通システム研究専門委員会 (IEICE ITS研究会）  
+後援：ITS Japan  
+テクニカルスポンサー：Technical sponsor by IEICE Taipei Section
+## 【日時】 2026年12月3日～4日 (updated)
+## 【会場】 [財団法人資訊工業策進会（III）building 14階「創新廳」](https://www.iii.org.tw/en)
+### （台北市松山區民生東路四段133號）
+## 【参加費】
+30,000 JPY（会員），40,000 JPY（非会員），10,000 JPY（学生），5,000 JPY（オンライン参加）   
+※オンライン参加について，現地視察，企業展示，デモなどのオンライン配信は致しません．研究会の一部のみの配信となりますこと，ご了承ください．
+## 【プログラム】
+詳細プログラムを以下で公開しております．   
+ [https://www.ieice.org/cs/aa-its/program/program20261203-en.html](https://www.ieice.org/cs/aa-its/program/program20261203-en.html)
+### 1日目（12月3日（木））
 - 13:00-13:30 受付
 - 13:30-13:50 開会挨拶
-- 13:50 招待講演3件
-- 14:50 休憩
-- 15:00 招待講演3件
-- 16:00 休憩
-- 16:20 パネル討論
+- 14:00 招待講演3件
+- 15:00 休憩
+- 15:10 招待講演3件
+- 16:10 休憩
+- 16:30 パネル討論
 - 17:20 挨拶
 - 17:30 企業展示・ポスターセッション
 - 18:30 閉会
@@ -52,12 +63,20 @@ tags:
 * **Title:** Hybrid Autonomous Driving enabled by Smart Mobility Digital Twin
 * **Abstract:** Autonomous driving is expected to play a key role in future smart mobility systems. However, conventional autonomous vehicles rely primarily on onboard sensors and intelligence, which face fundamental limitations in perceiving occluded objects, predicting complex traffic situations, and ensuring safety in dynamic urban environments. To overcome these challenges, we have developed a novel framework for *Hybrid Autonomous Driving enabled by Smart Mobility Digital Twin*, integrating connected vehicles, intelligent roadside infrastructure, wireless communications, and artificial intelligence.
 
+---
 
+![Yoshiharu Doi](./img/20261203/doi.jpg)
+
+* **Yoshiharu Doi** (Leader of ITS Smart Pole Promotion Project, ITS Japan. ITS Promotion Dept., Mobility ITS Platform Planning Div., Toyota Motor Corporation)
+* **Title:** ITS cooperative infrastructure in Japan, led by ITS Japan
+* **Abstract:** Abstract: Since 2020, ITS Japan has been engaged in defining specifications for and promoting the adoption of "smart poles"-infrastructure that can support safe driving and autonomous vehicle operations. In 2025, the organization published "Smart Pole Guidelines 1.0." Momentum toward the deployment of smart poles in Japan is accelerating: they have been identified as a key technology within the 17 strategic areas designated by the Cabinet; the Japan Automobile Manufacturers Association has emphasized the necessity of cooperative ITS infrastructure to achieve the goals of "zero traffic fatalities" and "freedom of mobility"; and the promotion of ITS has been incorporated into the Third Plan for the Promotion of Bicycle Use. My presentation will provide an overview of these developments.
+
+---
 
 ![Henry Meng](./img/20261203/meng.jpg)
 
 * **Henry Meng** (Chief Research and Development Officer, Institute for Information Industry, Taiwan)
-* **Title:** Smart Pole Empowering Two-Wheeler Safety: AI Roadside Perception and Real-Time Risk Warning
+* **Title:** AI-Powered Next-Gen Connected Mobility: From Smart Pole Roadside Perception to Two-Wheeler Safety
 * **Abstract:** This presentation explores innovative applications of smart poles to enhance the safety of two-wheeler riders and vulnerable road users. It introduces how the Institute for Information Industry (III) leverages smart sensing and Vehicle-to-Everything (V2X) technologies to integrate roadside environmental perception, traffic risk detection, and real-time information delivery. These capabilities help drivers identify blind spots and potential collision risks earlier, improving safety alerts at intersections. By integrating intelligent roadside infrastructure with cooperative vehicle-infrastructure systems, the approach extends the perception capabilities of conventional in-vehicle systems and provides enhanced safety protection for motorcyclists, cyclists, and pedestrians, demonstrating the potential of Taiwan’s intelligent transportation technologies to improve road safety.
 
 
@@ -78,7 +97,7 @@ tags:
 
 ---
 
-## 2日目（12月4日（金））
+### 2日目（12月4日（金））
 スマートポール見学会（予定）
 - 08:20 【集合・移動】IIIビル集合，貸し切りバスにて移動開始
 - 09:00 【見学①】松山文創園区
@@ -90,8 +109,9 @@ tags:
 
 
 
-# 参加申し込み（10月23日〆切）
-<a href="https://docs.google.com/forms/d/e/1FAIpQLSd9ttFz8gakDgKJCHk-LyIJJrp2hvKo_qOUEFXpWOOHaUAdTA/viewform?usp=dialog" target="_blank">　Google form</a>からご登録ください．  
+# 参加申し込み（ ~~10月23日〆切~~ ~~11月16日まで締切延長中~~ 締切済）
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSd9ttFz8gakDgKJCHk-LyIJJrp2hvKo_qOUEFXpWOOHaUAdTA/viewform?usp=dialog" target="_blank">　Google form</a>からご登録ください．  <BR>
+なお，準備の都合上，上限人数に達した場合は早期に締め切る場合がございます．お早めにご登録ください．
 
 ※formの利用に問題がある場合はメール（宛先：aa-its-core [at] mail.ieice.org）で以下の内容をご連絡ください．
 - 氏名，ご所属，メールアドレス
@@ -99,11 +119,11 @@ tags:
 - 登録種別（学会員 or 非会員 or 学生）
 - 参加形態（現地参加 or オンライン参加）※現地視察，企業展示，デモなどのオンライン配信は致しません．研究会の一部のみの配信となりますこと，ご了承ください
 
-# 企業展示について
-エントリーを希望される方はメール（宛先：aa-its-core [at] mail.ieice.org）でご連絡ください．
+# 企業展示について（ ~~10月23日〆切~~  ~~11月16日まで締切延長中~~締切済）
+エントリー（90,000 JPY～）を希望される方はメール（宛先：aa-its-core [at] mail.ieice.org）でご連絡ください．
 
 
-# ポスターセッションについて（10月23日〆切）
+# ポスターセッションについて（ ~~10月23日〆切~~  ~~11月16日まで締切延長中~~ 締切済）
 一般発表としてポスターセッションを予定しています．
 ご発表いただける方は，上記参加申し込みに加え，発表を<a href="https://ken.ieice.org/ken/program/index.php?tgid=IEICE-AA-ITS" target="_blank">研究会システム</a>で登録ください．
 
@@ -111,5 +131,5 @@ tags:
 - 言語は英語
 - A4 1枚～6枚の予稿（<a href="https://www.ieice.org/jpn_r/event/kenkyukai/index.html" target="_blank">研究会スタイルファイル</a>を利用ください）を別途提出（11月27日（金）締切）
 
---
-
+---
+![logo](./img/20261203/logo_iii.jpg)
