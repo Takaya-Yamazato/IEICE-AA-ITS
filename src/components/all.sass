@@ -1,5 +1,16 @@
 // @import "~bulma/sass/utilities/initial-variables"
 @use "bulma"
+@use "bulma/sass/themes/light"
+@use "bulma/sass/themes/setup"
+
+// ダークモード回避：OS（iOS 等）がダークモードでも常にライトテーマを使う
+:root, html, [data-theme="light"]
+  color-scheme: light only
+
+@media (prefers-color-scheme: dark)
+  :root, html, [data-theme="light"]
+    @include light.light-theme
+    @include setup.setup-theme
 
 // Config vars
 // Kaldi logo brand color: #FD461E
