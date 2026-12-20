@@ -44,7 +44,7 @@
     "build": "gatsby clean && gatsby build --prefix-paths",
     "develop": "gatsby clean && gatsby develop",
     "format": "prettier --trailing-comma es5 --no-semi --single-quote --write \"{gatsby-*.js,src/**/*.js}\"",
-    "package update w/o ncu update": "ncu -u -x react,react-dom && rm -rf node_modules yarn.lock package.lock && npm install && npm run build",
+    "package update w/o ncu update": "ncu -u -x react,react-dom,sass,sass-loader && rm -rf node_modules yarn.lock package.lock && npm install && npm run build",
     "npm package update": "ncu -u && rm -rf node_modules yarn.lock package.lock && npm install && npm run build"
   },
   "devDependencies": {
